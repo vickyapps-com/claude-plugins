@@ -1,0 +1,30 @@
+{
+  "name": "zipped",
+  "version": "0.2.1",
+  "description": "Publish a design, HTML page, artifact or static site online and get a shareable link. Free website hosting from your chat, with Zipped.app.",
+  "license": "MIT",
+  "author": {
+    "name": "Zipped.app",
+    "url": "https://zipped.app"
+  },
+  "homepage": "https://zipped.app/docs/mcp",
+  "documentationUrl": "https://zipped.app/docs/mcp",
+  "supportUrl": "https://zipped.app/contact",
+  "privacyPolicyUrl": "https://zipped.app/privacy",
+  "termsOfServiceUrl": "https://zipped.app/terms",
+  "keywords": [
+    "publish",
+    "deploy",
+    "host",
+    "share-link",
+    "website",
+    "html",
+    "artifact",
+    "design",
+    "prototype",
+    "landing-page",
+    "react",
+    "static-site",
+    "client-review"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "vickyapps-com",
+  "description": "Claude Code plugins from vickyapps-com",
+  "owner": {
+    "name": "vickyapps-com"
+  },
+  "plugins": [
+    {
+      "name": "zipped",
+      "source": "./plugins/zipped",
+      "description": "Publish a design, HTML page, artifact or static site online and get a shareable link. Free website hosting from your chat, with Zipped.app."
+    }
+  ]
+}
