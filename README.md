@@ -63,6 +63,16 @@ The plugin is free and MIT licensed. Zipped.app Free has 1 site and 50 MB of sto
 - [Deploy from GitHub Actions](https://zipped.app/docs/github-action)
 - [Use the REST API with an API key](https://zipped.app/docs/api-keys)
 
+## What data does the plugin send?
+
+The plugin connects Claude Code to `my.zipped.app`, after you sign in. It sends nothing to any other service.
+
+- **What goes to Zipped.app:** the files you agree to publish, the site name and address you choose, site setting changes, and any review comment status you ask Claude to change.
+- **What comes back:** your plan limits, your list of sites, publish results and the review comments on your sites.
+- **Who can see a published site:** anyone with its link.
+
+See the [Zipped.app privacy policy](https://zipped.app/privacy) for how Zipped.app handles this data.
+
 ## Disconnect
 
 Go to [my.zipped.app](https://my.zipped.app), open **Settings**, then **Apps and keys**. Under **Connected apps**, click **Disconnect**. Your sites stay as they are.
