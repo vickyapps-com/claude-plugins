@@ -1,6 +1,6 @@
 {
   "name": "zipped",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Publish a design, HTML page, artifact or static site online and get a shareable link. Free website hosting from your chat, with Zipped.app.",
   "license": "MIT",
   "icon": "./.claude-plugin/icon.png",
